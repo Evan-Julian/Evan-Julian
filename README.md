@@ -303,14 +303,61 @@ Relevant certifications and professional learning:
 </p>
 
 
-## 📈 Contribution Activity
+## 🌱 Currently Exploring
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Frontend Development
+
+- React.js
+- Responsive Web Design
+- Modern UI Development
+
+&nbsp;
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 UI/UX Design
+
+- User-Centered Design
+- Wireframing & Prototyping
+- Interface Design
+
+&nbsp;
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Machine Learning
+
+- Deep Learning
+- Computer Vision
+- Model Deployment
+
+&nbsp;
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data Analytics
+
+- Data Analysis & Visualization
+- SQL & Python
+- Power BI & Tableau
+
+&nbsp;
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Evan-Julian&bg_color=0D1117&color=C6FF00&line=C6FF00&point=FFFFFF&area=true&hide_border=true"
-    width="100%"
-    alt="Evan Julian Contribution Activity Graph"
-  />
+  <code>ALWAYS LEARNING · ALWAYS BUILDING</code>
 </p>
 
 ---
