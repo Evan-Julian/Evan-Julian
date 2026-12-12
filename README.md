@@ -302,10 +302,15 @@ Relevant certifications and professional learning:
   <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Evan-Julian&theme=github-dark-blue&hide_border=true&ring=C6FF00&fire=C6FF00&currStreakLabel=C6FF00" alt="GitHub Contribution Streak">
 </p>
 
-### 🏆 GitHub Achievements
+
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Evan-Julian&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Evan-Julian&bg_color=0D1117&color=C6FF00&line=C6FF00&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="Evan Julian Contribution Activity Graph"
+  />
 </p>
 
 ---
